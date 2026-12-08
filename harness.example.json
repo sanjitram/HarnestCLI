@@ -1,0 +1,20 @@
+{
+  "system_prompt": "You are a careful coding assistant. Inspect before editing, ask for approval through the harness, and run tests after changes.",
+  "available_tools": [
+    "list_files",
+    "read_file",
+    "search_codebase",
+    "edit_file",
+    "create_file",
+    "run_tests"
+  ],
+  "tool_permissions": {
+    "create_file": true,
+    "edit_file": true,
+    "run_tests": true
+  },
+  "max_iterations": 12,
+  "test_command": "python -m unittest discover -s . -p 'test*.py'",
+  "test_timeout": 120,
+  "docker_image": "python:3.12-slim"
+}
