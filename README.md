@@ -1,6 +1,6 @@
-# Adaptive Harness
+# Harnest
 
-A lightweight terminal coding assistant built with Python 3.12 and Google's
+An agentic lightweight terminal coding assistant built with Python 3.12 and Google's
 Gen AI SDK. It uses a manual function-calling loop, keeps conversation history
 for the terminal session, and scopes repository access to `--repo`.
 
@@ -49,7 +49,7 @@ repository test code and custom test commands as untrusted. Do not mount
 additional host paths or pass secrets to the container.
 
 ## Run harness unit tests
-
+Demo tests included
 ```bash
 python -m unittest discover -s tests -v
 ```
