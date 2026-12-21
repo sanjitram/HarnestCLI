@@ -1,4 +1,4 @@
-# Harnest
+# HarnestCLI
 
 An agentic lightweight terminal coding assistant built with Python 3.12 and Google's
 Gen AI SDK. It uses a manual function-calling loop, keeps conversation history
